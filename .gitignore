@@ -1,0 +1,16 @@
+# Ignore virtual environments
+venv/
+myvenv/
+venv311/
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore generated 3D output files (Optional but recommended)
+# These look like test results rather than source code.
+*.ply
+*.obj
+
+# Ignore VS Code settings (Optional)
+.vscode/
